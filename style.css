@@ -1,0 +1,61 @@
+.buttons{
+    display: flex;
+    justify-content: center;
+    padding: 10px;
+    margin: 10px;
+}
+#player1{
+    margin-left: 10px;
+}
+#player2{
+    margin-left: 10px;
+}
+#player3{
+    margin-left: 10px;
+}
+#player4{
+    margin-left: 10px;
+}
+button:hover{
+    transform: scaleX(1);
+    background-color: blue;
+    color: aliceblue;
+    border-radius: 20px;
+    border: 10px solid black;
+    border: none;
+}
+
+body{
+
+    height:100% ;
+    background-image: url(https://s.cafebazaar.ir/images/icons/com.popupgames.ludo.king.club.dice.board.game-2bf0e1a7-998a-4c83-af95-3a6d538a005a_512x512.webp);
+    background-repeat: no-repeat;
+    background-size: 900px;
+    background-position:center ;
+    background-attachment: fixed;
+
+}
+
+@media (max-width: 600px) {
+    .buttons {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    button {
+        width: 40%;
+        margin: 8px 0;
+        font-size: 16px;
+    }
+
+    #player1, #player2, #player3, #player4 {
+        margin-left: 0;
+        width: 80px;
+    }
+
+    body {
+        background-size: 100%;
+        background-position: center;
+    }
+}
+
